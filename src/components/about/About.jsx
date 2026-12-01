@@ -5,7 +5,7 @@ import AskMarc from './AskMarc'
 // What Marc is working on right now (replaces the old stat cards, which repeated the hero metrics)
 const now = [
   { label: 'Building', value: 'MyAutoTab, a multi-tenant SaaS' },
-  { label: 'Studying', value: 'Applied Agentic AI (Virginia Tech)' },
+  { label: 'Studying', value: 'Applied Generative AI and Agentic AI Specialization (Virginia Tech, expected completion April 2027)' },
   { label: 'Earning', value: 'CompTIA Security+' },
   { label: 'Experimenting', value: 'Local LLMs on a Mac mini M5 Pro' }
 ]
@@ -17,7 +17,7 @@ const certs = [
   { name: 'AWS Cloud Practitioner (2022–2026)', status: 'expired' },
   { name: 'CIW JavaScript Specialist (2021)' },
   { name: 'CompTIA Security+', status: 'in progress' },
-  { name: 'Virginia Tech Applied Agentic AI', status: 'in progress' }
+  { name: 'Virginia Tech Applied Generative AI and Agentic AI Specialization', status: 'expected completion April 2027' }
 ]
 
 const About = () => {

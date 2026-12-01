@@ -303,7 +303,6 @@
 
 .prose blockquote {
     padding: 0.2rem 0 0.2rem 1.2rem;
-    border-left: 3px solid var(--color-primary);
     color: var(--color-muted);
     font-style: italic;
 }

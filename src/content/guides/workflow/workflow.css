@@ -274,7 +274,6 @@
 .wf-callout {
     padding: 1.1rem 1.25rem;
     border: 1px dashed var(--color-border);
-    border-left: 3px solid var(--color-muted);
     border-radius: 0.6rem;
 }
 
