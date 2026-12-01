@@ -4,29 +4,17 @@ const data = [
   {
     id: 1,
     company: 'MyAutoTab',
-    title: 'Founder & Software Engineer',
-    note: 'MyAutoTab is a product of Eximula LLC; early development began as a side project in 2026.',
+    title: 'AI & Cloud Platform Engineer (Independent Product & Consulting)',
+    note: 'Self-employed',
     location: 'Remote',
     dates: "Sep '26 – Present",
     highlights: [
-      'Designed and built a multi-tenant vehicle management SaaS end to end: React, .NET/EF Core, PostgreSQL with Row-Level Security, GitHub Actions, Render, Cloudflare.',
-      'Built a semi-autonomous, test-driven coding agent workflow with Claude Code that cut feature delivery from about a week to under a day.',
-      'Built security and database audits into the development workflow, alongside a GitHub Actions CI/CD pipeline, to catch issues in agent-written code before release.'
+      'Architected and deployed MyAutoTab as a production multi-tenant SaaS application, enforcing strict tenant data isolation at the database layer with PostgreSQL Row-Level Security (RLS).',
+      'Built a test-driven coding workflow using custom tool integrations and automated validation checks, cutting feature development and release cycles from days to hours.',
+      'Automated release gates in GitHub Actions to run test suites, security scans, and database schema checks on every pull request, preventing regressions and unsafe migrations from reaching production.',
+      'Led 9 pro bono consulting and training sessions for professionals and entrepreneurs, helping participants automate repetitive business tasks and adopt reliable AI tools into their daily work.'
     ],
-    tags: ['Agentic AI Development', 'Claude Code', 'Full-Stack Development', 'React', '.NET', 'PostgreSQL']
-  },
-  {
-    id: 2,
-    company: 'Independent Work',
-    title: 'AI Adoption Trainer',
-    location: 'Gaithersburg, MD (Remote)',
-    dates: "Sep '26 – Present",
-    highlights: [
-      'Led 9 AI adoption trainings (1–3 hours each) for 11 attendees, covering everyday AI use, prompting, and the move from cloud chat tools to local AI setups.',
-      'Attendees reported greater confidence in prompting and left with a plan to implement AI in areas of their lives they hadn’t considered.',
-      'Explained the security risks of relying only on cloud AI models, ethical and unethical uses of AI, and practical steps to protect personal and work data.'
-    ],
-    tags: ['AI Training', 'Prompting', 'Local AI', 'AI Security', 'AI Ethics']
+    tags: ['Agentic AI Development', 'PostgreSQL', 'GitHub Actions', 'CI/CD', 'React', '.NET', 'AI Training']
   },
   {
     id: 3,
