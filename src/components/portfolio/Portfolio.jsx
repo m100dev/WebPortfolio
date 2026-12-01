@@ -20,11 +20,11 @@ const data = [
     id: 1,
     images: [{ src: IMG_MYAUTOTAB, caption: 'MyAutoTab dashboard' }],
     title: 'MyAutoTab',
-    description: 'Multi-tenant vehicle management SaaS built end to end. Tenant data isolation with PostgreSQL Row-Level Security, automated backups, and a GitHub Actions CI/CD pipeline. In staging with 5 test users.',
+    description: 'Multi-tenant vehicle management SaaS built end to end. Tenant data isolation with PostgreSQL Row-Level Security, automated backups, and a GitHub Actions CI/CD pipeline. Live in production, now in beta.',
     stack: ['React', '.NET / EF Core', 'PostgreSQL', 'GitHub Actions', 'Render', 'Cloudflare'],
     repo: 'private',
     video: 'https://www.youtube.com/watch?v=b7TRmFrNALg',
-    demo: 'https://web.staging.myautotab.com'
+    demo: 'https://myautotab.com'
   },
   {
     id: 6,

@@ -11,7 +11,7 @@ export const prompts = [
   {
     id: 'building',
     question: 'What are you building right now?',
-    answer: 'Right now that’s MyAutoTab, a vehicle management app for owners of cars, boats, jet skis, and ATVs. I built it end to end with React, .NET, and PostgreSQL: a multi-tenant SaaS with tenant data isolation through PostgreSQL Row-Level Security, automated backups, and a GitHub Actions CI/CD pipeline. It’s in staging with 5 test users. On the side, I run a sandboxed local AI agent on a Mac mini M5 Pro, comparing open-source LLMs on speed and output quality.',
+    answer: 'Right now that’s MyAutoTab, a vehicle management app for owners of cars, boats, jet skis, and ATVs. I built it end to end with React, .NET, and PostgreSQL: a multi-tenant SaaS with tenant data isolation through PostgreSQL Row-Level Security, automated backups, and a GitHub Actions CI/CD pipeline. It’s live in production, now in beta. On the side, I run a sandboxed local AI agent on a Mac mini M5 Pro, comparing open-source LLMs on speed and output quality.',
     link: { href: '#portfolio', label: 'See the projects' }
   },
   {
@@ -23,7 +23,7 @@ export const prompts = [
   {
     id: 'ai',
     question: 'How do you use AI to build software?',
-    answer: 'I build MyAutoTab with a test-driven Claude Code workflow that cut feature delivery from about a week to under a day. It has automated gates for quality, security, and process discipline so agent-written code doesn’t reach production unchecked: specialized subagents (a read-only researcher, a reviewer, and a test-runner), database security audits in the development workflow, and plan-driven changes where every change starts with a spec and acceptance criteria. I rebuilt this site the same way, with an AI coding agent working from written specs and my review before anything shipped.',
+    answer: 'I build MyAutoTab with a test-driven Claude Code workflow that cut feature delivery from days to hours. It has automated gates for quality, security, and process discipline so agent-written code doesn’t reach production unchecked: specialized subagents (a read-only researcher, a reviewer, and a test-runner), database security audits in the development workflow, and plan-driven changes where every change starts with a spec and acceptance criteria. I rebuilt this site the same way, with an AI coding agent working from written specs and my review before anything shipped.',
     link: { to: '/guides/ai-autonomy-levels', label: 'Read my AI autonomy framework' }
   },
   {
