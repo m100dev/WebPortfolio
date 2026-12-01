@@ -45,7 +45,7 @@ const AiEngineering = () => {
 
       <div className='ai-engineering__intro reveal'>
         <p>
-          I build MyAutoTab with a test-driven Claude Code workflow that cut feature delivery from about a week to under a day — with automated gates for quality, security, and process discipline so agent-written code doesn't reach production unchecked.
+          I build MyAutoTab with a test-driven Claude Code workflow that cut feature delivery from days to hours — with automated gates for quality, security, and process discipline so agent-written code doesn't reach production unchecked.
         </p>
       </div>
 

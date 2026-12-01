@@ -55,7 +55,7 @@ const About = () => {
                 I’m a cloud, DevOps, and AI engineer in the DC/Maryland area, and I like building things that actually get used.
               </p>
               <p>
-                Right now that’s MyAutoTab, a vehicle management app for owners of cars, boats, jet skis, and ATVs. I built it end to end with React, .NET, and PostgreSQL and set up CI/CD with GitHub Actions. I use a test-driven Claude Code workflow that took features from about a week to under a day. I share the build on YouTube, including <a href="https://www.youtube.com/watch?v=b7TRmFrNALg" target="_blank" rel="noreferrer">a walkthrough of how I debugged a race condition</a>.
+                Right now that’s MyAutoTab, a vehicle management app for owners of cars, boats, jet skis, and ATVs. I built it end to end with React, .NET, and PostgreSQL and set up CI/CD with GitHub Actions. I use a test-driven Claude Code workflow that took features from days to hours. I share the build on YouTube, including <a href="https://www.youtube.com/watch?v=b7TRmFrNALg" target="_blank" rel="noreferrer">a walkthrough of how I debugged a race condition</a>.
               </p>
               <p>
                 Before this, I spent six years keeping enterprise systems running for a city government, a healthcare company, and airline customers on AWS and Azure, including identity and device management for 3,000+ devices at the City of Miami Beach.
