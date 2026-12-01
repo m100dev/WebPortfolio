@@ -34,7 +34,7 @@ export const prompts = [
   {
     id: 'roles',
     question: 'Are you open to roles?',
-    answer: 'Yes. I’m open to Cloud, DevOps & AI engineering roles in the DC/Maryland area or remote. I’m a U.S. citizen, eligible for a security clearance. The quickest way to reach me is mbastien.dev@gmail.com or the contact form.',
+    answer: 'Yes. I’m open to Cloud, DevOps & AI engineering roles in the DMV area or remote. I’m a U.S. citizen, eligible for a security clearance. The quickest way to reach me is mbastien.dev@gmail.com or the contact form.',
     link: { href: '#contact', label: 'Get in touch' }
   }
 ]
