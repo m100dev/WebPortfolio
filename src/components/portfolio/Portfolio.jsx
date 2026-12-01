@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import './portfolio.css'
-import IMG_MYAUTOTAB from '../../assets/MyAutoTabProject.webp';
+import IMG_MYAUTOTAB from '../../assets/MyAutoTabLanding.webp';
 import IMG_AVD from '../../assets/Hybrid_Identity.webp';
 import IMG_1101_SITE from '../../assets/1101-Brickell-Site.webp';
 import IMG_1101_MAPS from '../../assets/1101-Maps-Api-Feature.webp';
@@ -18,7 +18,7 @@ import ImageZoom, { ZOOM_TRANSITION_NAME, canMorph } from './ImageZoom';
 const data = [
   {
     id: 1,
-    images: [{ src: IMG_MYAUTOTAB, caption: 'MyAutoTab dashboard' }],
+    images: [{ src: IMG_MYAUTOTAB, caption: 'MyAutoTab landing page' }],
     title: 'MyAutoTab',
     description: 'Multi-tenant vehicle management SaaS built end to end. Tenant data isolation with PostgreSQL Row-Level Security, automated backups, and a GitHub Actions CI/CD pipeline. Live in production, now in beta.',
     stack: ['React', '.NET / EF Core', 'PostgreSQL', 'GitHub Actions', 'Render', 'Cloudflare'],
@@ -206,7 +206,7 @@ function Portfolio() {
   return (
     <section id='portfolio'>
       <h5 className='reveal'>01 — Work</h5>
-      <h2 className='reveal'>Selected projects</h2>
+      <h2 className='reveal'>Projects</h2>
       <div className="container portfolio__container">
         {
           data.map(({id, images, fit, title, description, stack, repo, video, demo}, index) => {
